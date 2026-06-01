@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753038258880",
+    "project_id": "ogretek-7c096",
+    "storage_bucket": "ogretek-7c096.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753038258880:android:c50daf30c049b5ff193325",
+        "android_client_info": {
+          "package_name": "com.example.ogretek"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo9C0mWWTmvI-daRs-gQDrwP_AY3fwwoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
